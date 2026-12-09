@@ -169,6 +169,43 @@
       </div>
     </div>
 
+    <div class="all-projects-card" data-category="personal">
+      <div class="project-image-container">
+        <div class="project-image-small"><i class="fas fa-calculator"></i></div>
+        <span class="project-category-badge personal" title="Personal"><i class="fas fa-user"></i></span>
+      </div>
+      <div class="project-card-content"><h3>MontMul: GPU Prime Search</h3>
+        <p>Rust crate that runs batched Montgomery modular squaring on GPUs, the inner step of a Fermat probable-prime test. CUDA kernels written in Rust compute each product with an M31 &times; M61 number-theoretic transform. Four RTX 5090s run 200k Fermat tests per hour on 100,000-bit numbers, the throughput of about 1,500 CPU cores running GMP. With it I found four new primes in Fibonacci-type sequences: the 12th tribonacci prime, T(939,586), with about 249,000 digits, two more in a second tribonacci sequence, and one in the pentanacci (Fibonacci 5-step) sequence. I also extended the tetranacci prime search past index 1.1 million. Previous searches cost over $50k in compute; mine cost under $50.</p>
+        <div class="project-tech" style="margin-top: 1rem;">
+          <span class="tech-tag">Rust</span><span class="tech-tag">CUDA</span><span class="tech-tag">GPU Programming</span><span class="tech-tag">Number Theory</span>
+        </div>
+        <div class="project-links" style="margin-top: 1rem;">
+          <a href="https://github.com/ShayManor/MontMul" class="project-link" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
+          <a href="https://crates.io/crates/montmul" class="project-link" target="_blank"><i class="fas fa-cube"></i> Crate</a>
+          <a href="https://oeis.org/A092835" class="project-link" target="_blank"><i class="fas fa-database"></i> OEIS A092835</a>
+          <a href="https://oeis.org/A157611" class="project-link" target="_blank"><i class="fas fa-database"></i> OEIS A157611</a>
+          <a href="https://oeis.org/A248757" class="project-link" target="_blank"><i class="fas fa-database"></i> OEIS A248757</a>
+          <a href="https://oeis.org/A303264" class="project-link" target="_blank"><i class="fas fa-database"></i> OEIS A303264</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="all-projects-card" data-category="personal">
+      <div class="project-image-container">
+        <div class="project-image-small"><i class="fas fa-robot"></i></div>
+        <span class="project-category-badge personal" title="Personal"><i class="fas fa-user"></i></span>
+      </div>
+      <div class="project-card-content"><h3>VLC</h3>
+        <p>A vision-language controller that turns a plain-language spec, such as "a kart for giving rides to kids at a fair", into a typed model predictive control program for the robot. Trained with SFT and GRPO on Qwen3.8-27B and evaluated on karts, arms, quadrotors, quadrupeds, and humanoids, including LIBERO and HumanoidBench tasks. WIP.</p>
+        <div class="project-tech" style="margin-top: 1rem;">
+          <span class="tech-tag">Robotics</span><span class="tech-tag">MPC</span><span class="tech-tag">Vision-Language Models</span><span class="tech-tag">GRPO</span>
+        </div>
+        <div class="project-links" style="margin-top: 1rem;">
+          <a href="https://github.com/ShayManor/Spec2MPC" class="project-link" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
+        </div>
+      </div>
+    </div>
+
     <div class="all-projects-card" data-category="publication">
       <div class="project-image-container">
         <div class="project-image-small"><i class="fas fa-robot"></i></div>
