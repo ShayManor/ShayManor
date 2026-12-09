@@ -18,7 +18,9 @@ Applications of AI in autonomous racing, financial modeling, and robotics.
 #### 🚀 Personal projects
 - **[AutonomousKart](https://github.com/EVC-Purdue/AutonomousKart)**: Won first place: full ROS2 self-driving stack for our racing kart (3DGS localization, EKF + RTK GPS, online param optimization)
 - **[ResearchViewer](https://researchviewer.org)**: full-stack arXiv explorer with HF-native dataset (Flask + DuckDB + React)
-- **[gpufindr.com](https://gpufindr.com)**: GPU cloud pricing aggregator (500+ users, Go + MCP)
+- **[gpufindr.com](https://gpufindr.com)**: GPU cloud pricing aggregator with MCP [![GPUFindr](https://img.shields.io/endpoint?url=https://pantheos.app/api/analytics/badge/gpufindr)](https://gpufindr.com)
+- **[gh-stats.com](https://gh-stats.com)**: Github README stats [![gh-stats](https://img.shields.io/endpoint?url=https://pantheos.app/api/analytics/badge/ghstats)](https://gh-stats.com)
+
 
 #### 📖 Research Projects:
 - **[Guardrail Distillation](https://github.com/ShayManor/Guardrail-Distillation)**: multi-stage KD pipeline for semantic segmentation on SegFormer (Cityscapes / ACDC) @ IDEAS Lab
