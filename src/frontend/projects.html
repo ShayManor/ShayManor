@@ -68,18 +68,15 @@
       </div>
     </div>
 
-    <div class="all-projects-card" data-category="work">
+    <div class="all-projects-card" data-category="publication">
       <div class="project-image-container">
         <div class="project-image-small"><i class="fas fa-robot"></i></div>
-        <span class="project-category-badge work" title="Work"><i class="fas fa-briefcase"></i></span>
+        <span class="project-category-badge publication" title="Writing"><i class="fas fa-file-alt"></i></span>
       </div>
-      <div class="project-card-content"><h3>Coreweave LLM Fine-tuning Platform</h3>
-        <p>Built an automated platform for fine-tuning LLMs with configurable Docker images (1k+ downloads). Fine-tuned Llama 3.1 8b achieving 48% MFU and improving MT-Bench scores by 28%, with load-balanced inference pipeline using vLLM.</p>
+      <div class="project-card-content"><h3>EARN: Online RL</h3>
+        <p>An online RL method that transfers control of a robot from a classical controller to a learned policy according to task outcomes. The policy's authority rises after each completed lap and falls after each failed one. On a Boston Dynamics Spot, the policy is twice as fast as a tuned controller after 75 laps of practice, with fewer training crashes than prior online RL methods. Submitted to a robotics conference.</p>
         <div class="project-tech" style="margin-top: 1rem;">
-          <span class="tech-tag">Flash Attention</span><span class="tech-tag">DeepSpeed</span><span class="tech-tag">Docker</span><span class="tech-tag">vLLM</span><span class="tech-tag">Slurm</span><span class="tech-tag">Kubernetes</span>
-        </div>
-        <div class="project-links" style="margin-top: 1rem;">
-          <a href="https://ghcr.io/coreweave/finetuner" class="project-link" target="_blank"><i class="fab fa-github"></i> Public Image</a>
+          <span class="tech-tag">Online RL</span><span class="tech-tag">Reinforcement Learning</span><span class="tech-tag">Robotics</span>
         </div>
       </div>
     </div>
@@ -100,6 +97,22 @@
       </div>
     </div>
 
+    <div class="all-projects-card" data-category="publication">
+      <div class="project-image-container">
+        <div class="project-image-small"><i class="fas fa-brain"></i></div>
+        <span class="project-category-badge publication" title="Writing"><i class="fas fa-file-alt"></i></span>
+      </div>
+      <div class="project-card-content"><h3>NUANCE: Natural Language Robotics</h3>
+        <p>A vision-language policy trained to follow vague robot commands such as "go a little faster" or "give the chair some more room". Two raters watch clips of a simulated Boston Dynamics Spot and rate how well it follows each instruction. A video reward model trained on those ratings scores the policy's actions during GRPO. On unseen scenes, raters score NUANCE 3.60 out of 5, against 1.39 for the base model.</p>
+        <div class="project-tech" style="margin-top: 1rem;">
+          <span class="tech-tag">Vision-Language Models</span><span class="tech-tag">GRPO</span><span class="tech-tag">Human-in-the-Loop</span><span class="tech-tag">Robotics</span>
+        </div>
+        <div class="project-links" style="margin-top: 1rem;">
+          <a href="https://doi.org/10.13140/RG.2.2.34520.33286" class="project-link" target="_blank"><i class="fas fa-book"></i> Preprint</a>
+        </div>
+      </div>
+    </div>
+
     <div class="all-projects-card" data-category="personal">
       <div class="project-image-container">
         <div class="project-image-small"><i class="fas fa-car"></i></div>
@@ -114,57 +127,6 @@
           <a href="https://github.com/EVC-Purdue/AutonomousKart" class="project-link" target="_blank"><i class="fab fa-github"></i>GitHub Repo</a>
           <a href="https://drive.google.com/file/d/1p3l1vheB02CzNcwwMtkLeXlBbbMJQSF0/view?usp=sharing" class="project-link" target="_blank"><i class="fa fa-map"></i>System Design</a>
           <a href="https://docs.google.com/presentation/d/1QyuTJwZS4Zg39DiCbJDMmNRwqoCLD_0kFvLsH1rQZY8/edit?usp=sharing" class="project-link" target="_blank"><i class="fa fa-book-open"></i>Poster</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="all-projects-card" data-category="publication">
-      <div class="project-image-container">
-        <div class="project-image-small"><i class="fas fa-atom"></i></div>
-        <span class="project-category-badge publication" title="Writing"><i class="fas fa-file-alt"></i></span>
-      </div>
-      <div class="project-card-content"><h3>A Sim-to-Real Study of Surface-Code Decoder Benchmarking</h3>
-        <p>First large-scale benchmark of quantum error-correction decoders and noise models against real data from the Willow chip, and the first independent evaluation of NVIDIA's Ising pre-decoder on hardware.</p>
-        <div class="project-tech" style="margin-top: 1rem;">
-          <span class="tech-tag">ML Training</span><span class="tech-tag">Quantum Error Correction</span><span class="tech-tag">Decoders</span><span class="tech-tag">Benchmarking</span>
-        </div>
-        <div class="project-links" style="margin-top: 1rem;">
-          <a href="https://arxiv.org/abs/2609.04557v1" class="project-link" target="_blank"><i class="fas fa-book"></i> arXiv</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="all-projects-card" data-category="publication">
-      <div class="project-image-container">
-        <div class="project-image-small"><i class="fas fa-cube"></i></div>
-        <span class="project-category-badge publication" title="Publication"><i class="fas fa-user"></i></span>
-      </div>
-      <div class="project-card-content"><h3>MERLIN</h3>
-        <p>Leading a project on lightweight 3D reconstruction for autonomous drone navigation. A metric 3D reconstruction model ~10x smaller and faster than SOTA, running fully on-device on a $249 Jetson Orin Nano. Distilled a 1.23B teacher to 230M with INT8 TensorRT for live inference at 20 FPS and ~10W, turning a single camera and IMU into a drift-bounded metric 3D map for indoor navigation. Introduces SWaP-C, a benchmark for size, weight, power, and cost in edge 3D perception. In progress.</p>
-        <div class="project-tech" style="margin-top: 1rem;">
-          <span class="tech-tag">3D Reconstruction</span><span class="tech-tag">Model Distillation</span><span class="tech-tag">TensorRT</span><span class="tech-tag">Edge Inference</span><span class="tech-tag">Computer Vision</span>
-        </div>
-        <div class="project-links" style="margin-top: 1rem;">
-          <a href="https://github.com/ShayManor/Merlin" class="project-link" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
-          <a href="https://huggingface.co/ShayManor/merlin-mapanything-student" class="project-link" target="_blank"><i class="fas fa-cube"></i> HF Model</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="all-projects-card" data-category="personal">
-      <div class="project-image-container">
-        <div class="project-image-small"><i class="fas fa-binoculars"></i></div>
-        <span class="project-category-badge personal" title="Personal"><i class="fas fa-user"></i></span>
-      </div>
-      <div class="project-card-content"><h3>ResearchViewer</h3>
-        <p>Never knew what papers to read next. Built a platform for detailed insights and recommendations to stay up-to-date on current hot research. Built dataset (huggingface-native), APIs, DevOps, and frontend.</p>
-        <div class="project-tech" style="margin-top: 1rem;">
-          <span class="tech-tag">Big Data</span><span class="tech-tag">Fullstack Development</span><span class="tech-tag">Self-hosting</span>
-        </div>
-        <div class="project-links" style="margin-top: 1rem;">
-          <a href="https://researchviewer.org" class="project-link" target="_blank"><i class="fas fa-file-alt"></i> Website</a>
-          <a href="https://github.com/shaymanor/researchviewer" class="project-link" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
-          <a href="https://huggingface.co/datasets/ShayManor/Labeled-arXiv" class="project-link" target="_blank"><i class="fas fa-database"></i>HF Dataset</a>
         </div>
       </div>
     </div>
@@ -206,31 +168,86 @@
       </div>
     </div>
 
-    <div class="all-projects-card" data-category="publication">
+    <div class="all-projects-card" data-category="personal">
+      <div class="project-image-container">
+        <div class="project-image-small"><i class="fas fa-chart-line"></i></div>
+        <span class="project-category-badge personal" title="Personal"><i class="fas fa-user"></i></span>
+      </div>
+      <div class="project-card-content"><h3>gh-stats</h3>
+        <p>GitHub README builder with editable widgets. Drag, configure, and drop live stats straight into your profile. 3-Tiered design for low latency and low cost with high caching. 4.2k monthly active users.</p>
+        <div class="project-tech" style="margin-top: 1rem;">
+          <span class="tech-tag">Fullstack Development</span><span class="tech-tag">System Design</span>
+        </div>
+        <div class="project-links" style="margin-top: 1rem;">
+          <a href="https://gh-stats.com/" class="project-link" target="_blank"><i class="fas fa-file-alt"></i> Website</a>
+          <a href="https://github.com/ShayManor/github-readme-stats" class="project-link" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="all-projects-card" data-category="personal">
+      <div class="project-image-container">
+        <div class="project-image-small"><i class="fas fa-binoculars"></i></div>
+        <span class="project-category-badge personal" title="Personal"><i class="fas fa-user"></i></span>
+      </div>
+      <div class="project-card-content"><h3>ResearchViewer</h3>
+        <p>Never knew what papers to read next. Built a platform for detailed insights and recommendations to stay up-to-date on current hot research. Built dataset (huggingface-native), APIs, DevOps, and frontend.</p>
+        <div class="project-tech" style="margin-top: 1rem;">
+          <span class="tech-tag">Big Data</span><span class="tech-tag">Fullstack Development</span><span class="tech-tag">Self-hosting</span>
+        </div>
+        <div class="project-links" style="margin-top: 1rem;">
+          <a href="https://researchviewer.org" class="project-link" target="_blank"><i class="fas fa-file-alt"></i> Website</a>
+          <a href="https://github.com/shaymanor/researchviewer" class="project-link" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
+          <a href="https://huggingface.co/datasets/ShayManor/Labeled-arXiv" class="project-link" target="_blank"><i class="fas fa-database"></i>HF Dataset</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="all-projects-card" data-category="work">
       <div class="project-image-container">
         <div class="project-image-small"><i class="fas fa-robot"></i></div>
-        <span class="project-category-badge publication" title="Writing"><i class="fas fa-file-alt"></i></span>
+        <span class="project-category-badge work" title="Work"><i class="fas fa-briefcase"></i></span>
       </div>
-      <div class="project-card-content"><h3>EARN: Online RL</h3>
-        <p>An online RL method that transfers control of a robot from a classical controller to a learned policy according to task outcomes. The policy's authority rises after each completed lap and falls after each failed one. On a Boston Dynamics Spot, the policy is twice as fast as a tuned controller after 75 laps of practice, with fewer training crashes than prior online RL methods. Submitted to a robotics conference.</p>
+      <div class="project-card-content"><h3>Coreweave LLM Fine-tuning Platform</h3>
+        <p>Built an automated platform for fine-tuning LLMs with configurable Docker images (1k+ downloads). Fine-tuned Llama 3.1 8b achieving 48% MFU and improving MT-Bench scores by 28%, with load-balanced inference pipeline using vLLM.</p>
         <div class="project-tech" style="margin-top: 1rem;">
-          <span class="tech-tag">Online RL</span><span class="tech-tag">Reinforcement Learning</span><span class="tech-tag">Robotics</span>
+          <span class="tech-tag">Flash Attention</span><span class="tech-tag">DeepSpeed</span><span class="tech-tag">Docker</span><span class="tech-tag">vLLM</span><span class="tech-tag">Slurm</span><span class="tech-tag">Kubernetes</span>
+        </div>
+        <div class="project-links" style="margin-top: 1rem;">
+          <a href="https://ghcr.io/coreweave/finetuner" class="project-link" target="_blank"><i class="fab fa-github"></i> Public Image</a>
         </div>
       </div>
     </div>
 
     <div class="all-projects-card" data-category="publication">
       <div class="project-image-container">
-        <div class="project-image-small"><i class="fas fa-brain"></i></div>
+        <div class="project-image-small"><i class="fas fa-atom"></i></div>
         <span class="project-category-badge publication" title="Writing"><i class="fas fa-file-alt"></i></span>
       </div>
-      <div class="project-card-content"><h3>NUANCE: Natural Language Robotics</h3>
-        <p>A vision-language policy trained to follow vague robot commands such as "go a little faster" or "give the chair some more room". Two raters watch clips of a simulated Boston Dynamics Spot and rate how well it follows each instruction. A video reward model trained on those ratings scores the policy's actions during GRPO. On unseen scenes, raters score NUANCE 3.60 out of 5, against 1.39 for the base model.</p>
+      <div class="project-card-content"><h3>A Sim-to-Real Study of Surface-Code Decoder Benchmarking</h3>
+        <p>First large-scale benchmark of quantum error-correction decoders and noise models against real data from the Willow chip, and the first independent evaluation of NVIDIA's Ising pre-decoder on hardware.</p>
         <div class="project-tech" style="margin-top: 1rem;">
-          <span class="tech-tag">Vision-Language Models</span><span class="tech-tag">GRPO</span><span class="tech-tag">Human-in-the-Loop</span><span class="tech-tag">Robotics</span>
+          <span class="tech-tag">ML Training</span><span class="tech-tag">Quantum Error Correction</span><span class="tech-tag">Decoders</span><span class="tech-tag">Benchmarking</span>
         </div>
         <div class="project-links" style="margin-top: 1rem;">
-          <a href="https://doi.org/10.13140/RG.2.2.34520.33286" class="project-link" target="_blank"><i class="fas fa-book"></i> Preprint</a>
+          <a href="https://arxiv.org/abs/2609.04557v1" class="project-link" target="_blank"><i class="fas fa-book"></i> arXiv</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="all-projects-card" data-category="publication">
+      <div class="project-image-container">
+        <div class="project-image-small"><i class="fas fa-cube"></i></div>
+        <span class="project-category-badge publication" title="Publication"><i class="fas fa-user"></i></span>
+      </div>
+      <div class="project-card-content"><h3>MERLIN</h3>
+        <p>Leading a project on lightweight 3D reconstruction for autonomous drone navigation. A metric 3D reconstruction model ~10x smaller and faster than SOTA, running fully on-device on a $249 Jetson Orin Nano. Distilled a 1.23B teacher to 230M with INT8 TensorRT for live inference at 20 FPS and ~10W, turning a single camera and IMU into a drift-bounded metric 3D map for indoor navigation. Introduces SWaP-C, a benchmark for size, weight, power, and cost in edge 3D perception. In progress.</p>
+        <div class="project-tech" style="margin-top: 1rem;">
+          <span class="tech-tag">3D Reconstruction</span><span class="tech-tag">Model Distillation</span><span class="tech-tag">TensorRT</span><span class="tech-tag">Edge Inference</span><span class="tech-tag">Computer Vision</span>
+        </div>
+        <div class="project-links" style="margin-top: 1rem;">
+          <a href="https://github.com/ShayManor/Merlin" class="project-link" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
+          <a href="https://huggingface.co/ShayManor/merlin-mapanything-student" class="project-link" target="_blank"><i class="fas fa-cube"></i> HF Model</a>
         </div>
       </div>
     </div>
@@ -283,23 +300,6 @@
           <a href="https://ghcr.io/shaymanor/gaussian_image:ubuntu22_cu122_te_ffmpeg_colmap" class="project-link" target="_blank"><i class="fab fa-docker"></i> Public Image</a>
           <a href="https://drive.google.com/file/d/1xUuJYaVCpUG6gcEyzRK5zr6dSOE6yUCy/view?usp=sharing" class="project-link" target="_blank"><i class="fas fa-car"></i> Abstract</a>
           <a href="https://docs.google.com/presentation/d/1QyuTJwZS4Zg39DiCbJDMmNRwqoCLD_0kFvLsH1rQZY8/edit?usp=sharing" class="project-link" target="_blank"><i class="fa fa-book-open"></i> Poster</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="all-projects-card" data-category="personal">
-      <div class="project-image-container">
-        <div class="project-image-small"><i class="fas fa-chart-line"></i></div>
-        <span class="project-category-badge personal" title="Personal"><i class="fas fa-user"></i></span>
-      </div>
-      <div class="project-card-content"><h3>gh-stats</h3>
-        <p>GitHub README builder with editable widgets. Drag, configure, and drop live stats straight into your profile. 3-Tiered design for low latency and low cost with high caching. 4.2k monthly active users.</p>
-        <div class="project-tech" style="margin-top: 1rem;">
-          <span class="tech-tag">Fullstack Development</span><span class="tech-tag">System Design</span>
-        </div>
-        <div class="project-links" style="margin-top: 1rem;">
-          <a href="https://gh-stats.com/" class="project-link" target="_blank"><i class="fas fa-file-alt"></i> Website</a>
-          <a href="https://github.com/ShayManor/github-readme-stats" class="project-link" target="_blank"><i class="fab fa-github"></i> GitHub Repo</a>
         </div>
       </div>
     </div>
