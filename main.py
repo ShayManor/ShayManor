@@ -6,12 +6,14 @@ from flask_cors import CORS
 
 from src.routes.blog import blog
 from src.routes.frontend import frontend
+from src.services import pantheos
 
 app = Flask(__name__, static_folder="src/frontend", static_url_path="")
 app.url_map.strict_slashes = False
 app.register_blueprint(blog)
 app.register_blueprint(frontend)
 CORS(app)
+app.after_request(pantheos.record)
 
 COMPRESSIBLE_TYPES = (
     "text/html",
